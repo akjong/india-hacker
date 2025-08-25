@@ -1,0 +1,6 @@
+name = "india-hacker"
+compatibility_date = "2025-08-25"
+main = "workers-site/index.js"
+
+[site]
+bucket = "./site"

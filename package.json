@@ -1,0 +1,14 @@
+{
+  "name": "india-hacker",
+  "version": "1.0.0",
+  "description": "Static site for india-hacker",
+  "main": "workers-site/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/kv-asset-handler": "0.4.0",
+    "wrangler": "4.32.0"
+  }
+}
